@@ -119,22 +119,9 @@ Once running, access the interactive API documentation:
 - `PUT /api/users/{id}` - Update user profile
 - `POST /api/users/upload-resume` - Upload resume
 
-### Teams
-- `POST /api/teams` - Create team post
-- `GET /api/teams` - Get all teams (with filters)
-- `GET /api/teams/{id}` - Get team by ID
-- `PUT /api/teams/{id}` - Update team
-- `DELETE /api/teams/{id}` - Delete team
-
 ### Hackathons
 - `GET /api/hackathons` - Get all hackathons
 - `POST /api/hackathons/sync` - Sync hackathons (Admin only)
-
-### Applications
-- `POST /api/applications` - Apply to a team
-- `GET /api/applications/team/{id}` - Get team applicants
-- `PUT /api/applications/{id}` - Update application status
-- `GET /api/applications/user/{id}` - Get user applications
 
 ### Favorites
 - `POST /api/favorites/{hackathonId}` - Add to favorites
